@@ -1,0 +1,10 @@
+**/node_modules
+**/venv
+**/.venv
+**/__pycache__
+**/.git
+backend/uploads
+backend/cineai.db
+frontend/build
+movies_clean_final.csv
+CINA.mov

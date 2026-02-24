@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: cine-ai-backend
+    env: docker
+    plan: free
+    rootDir: backend
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: TMDB_API_KEY
+        sync: false
+      - key: SECRET_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
